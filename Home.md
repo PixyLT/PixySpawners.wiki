@@ -1,4 +1,4 @@
 Welcome to the **PixySpawners** wiki!
 
-* Permissions
-* Commands
+* [Permissions](https://github.com/PixyLT/PixySpawners/wiki/Permissions)
+* [Commands](https://github.com/PixyLT/PixySpawners/wiki/Commands)
